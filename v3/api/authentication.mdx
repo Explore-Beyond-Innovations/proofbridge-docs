@@ -426,7 +426,7 @@ and do not store the refresh token yourself: the `pb_refresh` cookie carries it.
 import { Wallet } from "ethers";
 import { SiweMessage } from "siwe";
 
-const API_URL = "https://api-staging.pfbridge.xyz";
+const API_URL = "https://api.pfbridge.xyz";
 const wallet = new Wallet(process.env.EVM_PRIVATE_KEY);
 
 async function post(path, body, token) {

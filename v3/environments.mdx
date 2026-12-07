@@ -1,13 +1,13 @@
 ---
 title: "Environments"
-description: "Where to find the ProofBridge app and API, on mainnet and on the soak testnet"
+description: "Where to find the ProofBridge app and API: the live testnet app and the soak"
 ---
 
 import Environments from "/snippets/environments.mdx";
 
-ProofBridge runs in two environments. **Soak** is the public testnet
-deployment, on Ethereum Sepolia and Stellar Testnet, with test tokens.
-**Mainnet** is the production deployment.
+ProofBridge runs in two environments, both on Ethereum Sepolia and Stellar
+Testnet with test tokens. **Testnet** is the live app. **Soak** is the
+deployment the public soak ran on.
 
 <Environments />
 
@@ -16,13 +16,14 @@ two tabs. Pick the environment you're working in and the links follow.
 
 ## What differs between them
 
-| | Mainnet | Soak |
+| | Testnet | Soak |
 | --- | --- | --- |
-| Networks | Ethereum, Stellar | Ethereum Sepolia, Stellar Testnet |
-| Funds | real assets | test tokens from the [faucet](/v3/guides/faucet) |
-| Contracts | the mainnet deployment | the testnet deployment on [Smart contracts](/v3/reference/smart-contracts) |
+| App | [app.pfbridge.xyz](https://app.pfbridge.xyz) | [staging.pfbridge.xyz](https://staging.pfbridge.xyz) |
+| Networks | Ethereum Sepolia, Stellar Testnet | Ethereum Sepolia, Stellar Testnet |
+| Funds | test tokens from the [faucet](/v3/guides/faucet) | test tokens from the [faucet](/v3/guides/faucet) |
 
 <Warning>
-Never send mainnet assets to a soak address. The two deployments are
-separate, and soak contracts are redeployed from time to time.
+Mainnet isn't live yet. Never send real assets to a ProofBridge address:
+both environments use test tokens, and their contracts are redeployed
+from time to time.
 </Warning>
